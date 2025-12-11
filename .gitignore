@@ -205,3 +205,24 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# Ignore dataset files
+data/
+
+# Ignore model files
+model/*.pkl
+
+# Ignore notebooks checkpoints
+notebooks/.ipynb_checkpoints/
+
+# Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+env/
