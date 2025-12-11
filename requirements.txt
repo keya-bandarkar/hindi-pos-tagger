@@ -1,0 +1,7 @@
+numpy
+pandas
+nltk
+sklearn-crfsuite
+scikit-learn
+joblib
+tqdm
